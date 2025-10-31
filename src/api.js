@@ -1,7 +1,7 @@
 
 import axios from "axios";
 
-const API_BASE = "http://localhost:8080"; // change if your backend runs elsewhere
+const API_BASE = "http://localhost:8082"; // change if your backend runs elsewhere
 
 // Create axios instance
 const api = axios.create({
